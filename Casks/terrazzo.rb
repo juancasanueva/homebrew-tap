@@ -1,6 +1,6 @@
 cask "terrazzo" do
-  version "1.0.26"
-  sha256 "9b70e8c09565827a4270afc8b4030b83fb5897afc58ceaebfecf24ebf629e841"
+  version "1.0.27"
+  sha256 "5e691899668317c71ea53d7c57d42861c4bbeda02ac56d83ec537dd1cba2fb98"
 
   url "https://github.com/juancasanueva/SWIFTUI_Terrazzo/releases/download/v#{version}/Terrazzo-#{version}.zip"
   name "Terrazzo"

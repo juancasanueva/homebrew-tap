@@ -1,6 +1,6 @@
 cask "tailscale-host-monitor" do
-  version "1.2.0"
-  sha256 "70290848d7b2252f572515fcb57cc5f10c20e6e4cf918e04cf414e369020810c"
+  version "1.2.1"
+  sha256 "69da05578903ba90f14a3232d07b9032ab464df32b5f21addbdc0679e96ad57e"
 
   url "https://github.com/juancasanueva/tailscale-host-monitor/releases/download/v#{version}/Tailscale-Host-Monitor-#{version}-macos-arm64.zip"
   name "Tailscale Host Monitor"

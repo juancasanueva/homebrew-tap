@@ -23,6 +23,9 @@ The Homebrew tap for my macOS apps:
   and notes in one window, synced through iCloud. Cask token `dayloom`, app bundle `Dayloom.app`.
 - **[YouTubeDownloader](https://github.com/juancasanueva/SWIFTUI_youtube_downloader)** — a menu bar app that
   downloads YouTube videos with yt-dlp. Cask token `yt_downloader`, app bundle `YouTubeDownloader.app`.
+- **[Tailscale Host Monitor](https://github.com/juancasanueva/tailscale-host-monitor)** — watch the machines
+  on your tailnet: SSH host vitals, alerts and an embedded terminal. Cask token `tailscale-host-monitor`,
+  app bundle `Tailscale Host Monitor.app`.
 - **[filefinder-tui](https://github.com/juancasanueva/filefinder-tui)** — a keyboard-first terminal file
   manager with previews, tabs and two panes. Formula `filefinder-tui`, command `filefinder-tui`.
 
